@@ -34,3 +34,13 @@ bundle exec jekyll serve
 1. Rename this repository to `YOUR_GITHUB_USERNAME.github.io` for a user site, or keep any repository name and enable GitHub Pages for a project site.
 2. Replace the placeholder profile values in `_config.yml`.
 3. Push the repository to GitHub.
+
+## Search visibility
+
+- `/robots.txt` permits crawling, including AI search crawlers, and points to `/sitemap.xml`. It also permits training crawlers; search access and training preferences can be configured separately if needed.
+- `jekyll-sitemap` generates the sitemap during the build. When changing the domain, update `url` and `baseurl` in `_config.yml`.
+- `jekyll-seo-tag` generates descriptions, canonical URLs, social metadata, and its default structured data. Set a unique `description` in each page's front matter.
+- The homepage includes a `Person` JSON-LD record generated from existing profile and research data in `_includes/person-schema.html`.
+- After deployment, verify that `/robots.txt` and `/sitemap.xml` return successfully. Verify ownership in Google Search Console, submit the sitemap, and inspect the main page URLs for indexing. These account steps are separate from committing the site files.
+
+Crawler access and structured data help discovery and interpretation; they do not guarantee indexing or citations in AI answers.

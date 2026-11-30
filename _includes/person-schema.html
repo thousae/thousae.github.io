@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ '/#person' | absolute_url | jsonify }},
+  "name": {{ site.author.name | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": {{ '/assets/images/profile.jpg' | absolute_url | jsonify }},
+  "description": {{ site.author.bio | jsonify }},
+  "sameAs": [
+    {{ site.links.scholar | jsonify }},
+    {{ site.links.github | jsonify }},
+    {{ site.links.linkedin | jsonify }}
+  ],
+  "knowsAbout": [
+    {% for area in site.data.research %}{{ area.name | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>

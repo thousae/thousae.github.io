@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Research
+description: "Saehun Chun's research on efficient AI systems, robot foundation models, and embodied AI, including inference, memory, caching, and computation reuse."
 permalink: /research/
 page_class: research-page
 ---

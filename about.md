@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+description: "About Saehun Chun, an integrated M.S./Ph.D. student at Sungkyunkwan University researching efficient AI systems, robot foundation models, and embodied AI."
 permalink: /about/
 ---
 
