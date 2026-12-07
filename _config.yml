@@ -35,7 +35,7 @@ video_popup:
   enabled: true
   start: "2026-12-07T00:00:00+09:00"
   end: "2026-12-12T00:00:00+09:00"
-  src: "/assets/video/HeMeR%20Demo%20Film.mp4"
+  src: "/assets/video/muted_hemer_1.mp4"
 
 markdown: kramdown
 permalink: /:title/
