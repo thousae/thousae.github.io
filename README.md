@@ -5,8 +5,8 @@ This is a Jekyll site prepared for GitHub Pages.
 ## Site structure
 
 - `index.md`: shared research identity and a short introduction.
-- `_layouts/home.html`: brief research areas, profile icons, and compact international publications.
-- `_data/research.yml`: Efficient AI Systems, Robot Foundation Models, and Embodied AI & Robot Learning; short summaries for Home and bullet points for Research.
+- `_layouts/home.html`: profile photo, research-focus line (Agentic AI · Efficient Inference Systems · Embodied AI), profile icons, and compact international publications.
+- `_data/research.yml`: Agentic AI, Efficient Inference Systems, and Embodied AI; bullet points for the Research page.
 - `_data/projects.yml`: five projects from the academic CV, with periods, roles, organizations, and contribution bullets.
 - `_data/publications.yml`: complete author lists, venues, and verified links.
 - `_includes/publications.html`: shared compact/full publication renderer; titles are plain text.

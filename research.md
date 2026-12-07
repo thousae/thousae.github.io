@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Research
-description: "Saehun Chun's research on efficient AI systems, robot foundation models, and embodied AI, including inference, memory, caching, and computation reuse."
+description: "Saehun Chun's research on agentic AI, efficient inference systems, and embodied AI, including memory, KV-cache reuse, and computation reuse."
 permalink: /research/
 page_class: research-page
 ---
 
-<p class="research-intro">I study efficient AI systems for foundation models and embodied agents, focusing on inference, memory, and computation reuse.</p>
+<p class="research-intro">I study agentic AI, efficient inference systems, and embodied AI, focusing on memory and computation reuse for foundation-model agents.</p>
 
 <section class="research-section" aria-labelledby="research-areas-title">
   <h2 id="research-areas-title">Research areas</h2>

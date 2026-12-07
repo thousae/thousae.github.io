@@ -6,7 +6,7 @@ layout: default
     <img class="profile-photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Photo of {{ site.author.name }}" width="480" height="523">
     <div class="profile-text">
     <h1>{{ site.author.name }}</h1>
-    <p class="identity">Efficient AI Systems · Foundation Models · Embodied AI</p>
+    <p class="identity">Agentic AI · Efficient Inference Systems · Embodied AI</p>
     {{ content }}
     <ul class="profile-links" id="links" aria-label="Contact and profiles">
       <li><a href="mailto:{{ site.author.email }}">{% include profile-icon.html name='email' %}<span>Email</span></a></li>
@@ -18,14 +18,6 @@ layout: default
     </ul>
     </div>
   </header>
-  <section class="research-areas" aria-labelledby="areas-title">
-    <div class="section-heading"><h2 id="areas-title">Current research</h2></div>
-    <dl class="area-list">
-      {% for area in site.data.research %}
-      <div><dt>{{ area.name }}</dt><dd>{{ area.short_description }}</dd></div>
-      {% endfor %}
-    </dl>
-  </section>
   <section class="publications" aria-labelledby="publications-title">
     <div class="section-heading"><h2 id="publications-title">Publications</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
     {% include publications.html compact=true %}

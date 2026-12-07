@@ -1,21 +1,15 @@
-- id: efficient-ai-systems
-  short_description: Memory, caching, and computation reuse.
-  name: Efficient AI Systems
-  description: Computation reuse, memory systems, caching, and low-latency inference for foundation models.
+- id: agentic-ai
+  name: Agentic AI
   points:
-    - Memory systems, KV-cache reuse, and foundation-model serving.
-    - Computation reuse and low-latency inference for interactive agents.
-- id: robot-foundation-models
-  short_description: Efficient multimodal inference and serving.
-  name: Robot Foundation Models
-  description: Efficient inference and serving for multimodal models operating in continuous perception–action loops.
+    - Structured memory that lets foundation-model agents retain and reconcile experience across long-horizon tasks.
+    - Reusable skills and executable code policies synthesized and refined with language models.
+- id: efficient-inference-systems
+  name: Efficient Inference Systems
   points:
-    - Efficient VLA and multimodal inference in continuous perception–action loops.
-    - Temporal reuse, asynchronous inference, and stale-state mitigation.
+    - KV-cache reuse, memory systems, and foundation-model serving.
+    - Computation reuse, asynchronous inference, and stale-state mitigation for low-latency VLA and multimodal models.
 - id: embodied-ai
-  short_description: VLA models and interactive embodied agents.
-  name: Embodied AI & Robot Learning
-  description: VLA models, robotic manipulation, long-horizon embodied tasks, and interactive agents.
+  name: Embodied AI
   points:
-    - Reusable robot skills, executable policies, and feedback-driven adaptation.
-    - Evaluation in simulation and real-world robotic manipulation.
+    - VLA models and embodied agents operating in continuous perception–action loops.
+    - Feedback-driven policy adaptation, evaluated in simulation and real-world robotic manipulation.

@@ -1,5 +1,5 @@
 title: Saehun Chun
-description: Efficient AI systems, foundation models, and embodied AI.
+description: Agentic AI, efficient inference systems, and embodied AI.
 url: "https://thousae.github.io"
 baseurl: ""
 lang: en
@@ -11,7 +11,7 @@ author:
   affiliation: CSI Agent Group
   location: Suwon, Korea
   email: "thousae@skku.edu"
-  bio: "I work on robot foundation models and embodied AI, with a focus on efficient inference, memory, and computation reuse for interactive multimodal systems."
+  bio: "I design memory and computation reuse so that foundation-model agents can act efficiently in real time, spanning agentic AI, efficient inference systems, and embodied AI."
 
 links:
   scholar: "https://scholar.google.com/citations?user=v-aLlUsAAAAJ&hl=ko"
