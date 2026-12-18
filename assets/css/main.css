@@ -6,9 +6,10 @@
   --border: #e4e4e4;
   --faint: #737373;
   --distinction: #c62828;
-  --oral-ink: #165b3b;
-  --oral-bg: #e9f5ed;
-  --oral-border: #b5dbbf;
+  --oral-ink: #9d2424;
+  --poster-ink: #165b3b;
+  --oral-bg: #fceceb;
+  --oral-border: #e9babb;
   --callout-bg: #eef4fd;
   color-scheme: light;
   --body-font: "Inter", Arial, sans-serif;
@@ -23,9 +24,10 @@
     --border: #2c3036;
     --faint: #8c8c8c;
     --distinction: #ff6b6b;
-    --oral-ink: #a6e5be;
-    --oral-bg: #17382a;
-    --oral-border: #39684e;
+    --oral-ink: #ffb3b0;
+    --poster-ink: #a6e5be;
+    --oral-bg: #351c23;
+    --oral-border: #86434a;
     --callout-bg: #172638;
     color-scheme: dark;
   }
@@ -76,7 +78,7 @@ nav { display: flex; gap: 25px; flex-wrap: wrap; }
   font-size: 0.875em;
   line-height: 1.45;
 }
-.distinction--poster { margin-inline-start: 0.25rem; color: var(--muted); font-weight: 500; }
+.distinction--poster { margin-inline-start: 0.25rem; color: var(--poster-ink); font-weight: 500; }
 .meta-separator { padding: 0 6px; color: var(--faint); }
 .page .pagetitle { margin-bottom: 22px; }
 .page h2 { margin: 30px 0 14px; font-size: 21px; scroll-margin-top: 24px; }
