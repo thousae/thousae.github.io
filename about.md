@@ -7,7 +7,7 @@ permalink: /about/
 
 I am interested in building foundation-model agents that can act efficiently in the real world. My work spans **agentic AI, efficient inference systems, and embodied AI**.
 
-I am a Ph.D. student in Software at Sungkyunkwan University, advised by Honguk Woo in [CSI Agent Group]({{ site.links.lab }}). My current research examines efficient multimodal inference, including VLA models operating under continuously changing observations.
+I am a Ph.D. student in Computer Science at Sungkyunkwan University, advised by Honguk Woo in [CSI Agent Group]({{ site.links.lab }}). My current research examines efficient multimodal inference, including VLA models operating under continuously changing observations.
 
 My earlier research focused on memory management and ML systems. That background led me to study computation and state reuse in long-running AI systems, and how those mechanisms can support responsive embodied agents.
 
